@@ -70,12 +70,12 @@ TWILIO_TOKEN=your_token
 ```bash
 mvn spring-boot:run
 ```
-##Author
+## Author
 
 Omayma Maalej
 Final Year Project – Water Consumption Management System
 
-##License
+## License
 
 This project is for educational purposes.
 
