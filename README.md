@@ -70,6 +70,8 @@ TWILIO_TOKEN=your_token
 ```bash
 mvn spring-boot:run
 ```
+The front-end repository is available here:  
+https://github.com/omaymamaalej/WaterConsumption.git
 ## Author
 
 Omayma Maalej
